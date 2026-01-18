@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Sword Master RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="enhanceModal" class="modal">
+        <div id="gameContainer">
+            <button id="closeModal">닫기(X)</button>
+            <div id="message"></div>
+            <h1>⚔ 검 강화 ⚔</h1>
+            <div id="swordFrame">
+                <img id="swordImage" src="sword_00.png" alt="검 이미지">
+            </div>
+            <p id="enhanceLevelText">+0</p>
+            <p id="swordStatusText">공격력: 2</p>
+            <p id="successRateText">성공 확률: 100%</p>
+            <p id="costText">강화 비용: 50 Gold</p>
+            <button id="enhanceButton">강화하기</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

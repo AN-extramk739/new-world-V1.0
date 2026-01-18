@@ -1,0 +1,39 @@
+body { margin: 0; background: #111; font-family: 'Malgun Gothic', sans-serif; overflow: hidden; }
+#gameCanvas { display: block; }
+
+.modal {
+    display: none; position: fixed; z-index: 100;
+    left: 0; top: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.85);
+}
+
+#gameContainer {
+    position: relative; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    text-align: center; color: white; background: #222; padding: 30px; 
+    border-radius: 20px; width: 320px; border: 3px solid #444;
+}
+
+#closeModal { position: absolute; right: 15px; top: 15px; cursor: pointer; background: #444; color: white; border: none; padding: 5px 10px; border-radius: 5px; }
+
+#swordFrame { 
+    width: 200px; height: 200px; margin: 15px auto; background: #333; 
+    border-radius: 10px; display: flex; align-items: center; justify-content: center;
+    border: 2px inset #555;
+}
+
+#swordImage { max-width: 90%; max-height: 90%; object-fit: contain; }
+
+#enhanceButton { 
+    padding: 12px 30px; font-size: 18px; background: orange; 
+    border: none; cursor: pointer; font-weight: bold; border-radius: 8px; color: white;
+}
+
+.success { animation: successFlash 0.5s ease; }
+@keyframes successFlash { 50% { box-shadow: 0 0 40px gold; border-color: gold; } }
+.fail { animation: failShake 0.4s ease; }
+@keyframes failShake { 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
+
+#message { height: 25px; font-weight: bold; margin-bottom: 10px; opacity: 0; }
+#message.show { opacity: 1; transition: 0.2s; }
+.message-success { color: #55ff55; }
+.message-fail { color: #ff5555; }
